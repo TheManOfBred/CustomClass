@@ -8,12 +8,12 @@ public class Yousif{
    
    //constructors
    public Yousif() {
-   age = 16;
-   height = .59;
-   location = "Seattle";
-   favoritePhrase = "Veda Veda Veda";
-   
-   sayingPhraseCurrently = false;
+      age = 16;
+      height = .59;
+      location = "Seattle";
+      favoritePhrase = "Veda Veda Veda";
+      
+      sayingPhraseCurrently = false;
    }
    
    public Yousif(int age, double height, String location, String favoritePhrase,   boolean sayingPhraseCurrently) {
@@ -21,7 +21,7 @@ public class Yousif{
       this.height = height;
       this.location = location;
       this.favoritePhrase = favoritePhrase;
-            this.sayingPhraseCurrently = sayingPhraseCurrently;
+      this.sayingPhraseCurrently = sayingPhraseCurrently;
    }
    //this constructor is og Yousif
    public Yousif(int age, String location) {
@@ -48,12 +48,19 @@ public class Yousif{
    
    public void move(String newLoc) {
       //Yousif will update location to newLoc
-      location = newLoc;
+      location =  newLoc;
    }
    
    public int birthday() {
       //Age will increase by 1
-      age += 1;
+      age = getAge() + 1;
       return age;
+   }
+   public int getAge() {
+      return age;
+   }
+   
+   public String getLoc() {
+      return location;
    }
 }
