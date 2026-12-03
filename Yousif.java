@@ -5,6 +5,7 @@ public class Yousif{
    private String location;
    private String favoritePhrase;
    private boolean sayingPhraseCurrently;
+   private Parent mother;
    
    //constructors
    public Yousif() {
@@ -14,14 +15,16 @@ public class Yousif{
       favoritePhrase = "Veda Veda Veda";
       
       sayingPhraseCurrently = false;
+      mother = new Parent("mom", 45);
    }
    
-   public Yousif(int age, double height, String location, String favoritePhrase,   boolean sayingPhraseCurrently) {
+   public Yousif(int age, double height, String location, String favoritePhrase,   boolean sayingPhraseCurrently, Parent mother) {
       this.age = age;
       this.height = height;
       this.location = location;
       this.favoritePhrase = favoritePhrase;
       this.sayingPhraseCurrently = sayingPhraseCurrently;
+      this.mother = mother;
    }
    //this constructor is og Yousif
    public Yousif(int age, String location) {
@@ -46,9 +49,9 @@ public class Yousif{
       System.out.println("Yousif says hoohohohohhoho");
    }
    
-   public void move(String newLoc) {
+   public void move(String location) {
       //Yousif will update location to newLoc
-      location =  newLoc;
+      this.location =  location;
    }
    
    public int birthday() {
@@ -56,6 +59,7 @@ public class Yousif{
       age = getAge() + 1;
       return age;
    }
+   //getter or accessor
    public int getAge() {
       return age;
    }
