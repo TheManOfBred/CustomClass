@@ -5,7 +5,7 @@ public class Yousif{
    private String location;
    private String favoritePhrase;
    private boolean sayingPhraseCurrently;
-   private Parent mother;
+   private Parent parent;
    
    //constructors
    public Yousif() {
@@ -15,21 +15,25 @@ public class Yousif{
       favoritePhrase = "Veda Veda Veda";
       
       sayingPhraseCurrently = false;
-      mother = new Parent("mom", 45);
+      parent = null;
    }
    
-   public Yousif(int age, double height, String location, String favoritePhrase,   boolean sayingPhraseCurrently, Parent mother) {
+   public Yousif(int age, double height, String location, String favoritePhrase,   boolean sayingPhraseCurrently, Parent parent) {
       this.age = age;
       this.height = height;
       this.location = location;
       this.favoritePhrase = favoritePhrase;
       this.sayingPhraseCurrently = sayingPhraseCurrently;
-      this.mother = mother;
+      this.parent = parent;
    }
    //this constructor is og Yousif
-   public Yousif(int age, String location) {
+   public Yousif(int age, String location, Parent parent) {
       this.age = age;
+      height = .59;
       this.location = location;
+      favoritePhrase = "Veda Veda Veda";
+      sayingPhraseCurrently = false;
+      this.parent = parent;
    }
    
    //methods
@@ -66,5 +70,14 @@ public class Yousif{
    
    public String getLoc() {
       return location;
+   }
+   
+   public String toString() {
+      String returnString;
+      returnString = "Age: " + age;
+      returnString += "\nHeight: " + height;
+      returnString += "\nLocation: " + location;
+      returnString += "\nFavorite phrase: " + favoritePhrase;
+      return returnString;
    }
 }
